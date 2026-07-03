@@ -1,0 +1,18 @@
+from PySide6.QtWidgets import QWidget, QLabel, QVBoxLayout
+
+
+class DashboardPage(QWidget):
+    def __init__(self):
+        super().__init__()
+
+        layout = QVBoxLayout()
+
+        titulo = QLabel("🏠 Dashboard")
+        titulo.setStyleSheet("""
+            font-size: 24px;
+            font-weight: bold;
+        """)
+
+        layout.addWidget(titulo)
+
+        self.setLayout(layout)
